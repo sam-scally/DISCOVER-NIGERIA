@@ -5,7 +5,7 @@ h1, h2, h3, h4, h5, h6
 }
 
 body{
-    font-family: 'Inter', aria, sans-serif;
+    font-family: 'Inter', arial, sans-serif;
     margin: 0;
     color: #0A2E1A;
     background-color: #ffffff;
@@ -22,13 +22,15 @@ header{
 }
 .navbar-nav .nav-link{
     color: #0a2e1a;
-    font-family: 'Space Grotesk', aria, sans-serif;
+    font-family: 'Space Grotesk', arial, sans-serif;
 
 }
 .navbar-nav .nav-link:hover{
-    color: #b4f43c;
+    color: #0a2e1a;
+    background-color: #b4f43c;
 }
 /*phone blck theme*/
+
 @media screen and (max-width: 650px){
     body{
         background-color: #000000;
@@ -36,16 +38,111 @@ header{
     }
     header{
         background-color: #0a2e1a;
-           
+
     }
     .logo, .navbar-nav .nav-link{
         color: #ffffff;
     }
-    .navbar toggler{
+    .navbartoggler{
+        border-color: #3ddc84;
+    }
+    a{
+        color: #ffffff;
+    }
+    .explore-grid-section{
+        background-color: #0a2e1a;
+
+    }
+    .explore-grid{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    explore-grid .grid-wide{
+        grid-column: 1/2;
+    }
+    btn-forest{
+        background-color: #3ddc84;
+        color: #0a2e1a;
         border-color: #3ddc84;
     }
 }
 
+/*footer*/
+footer {
+    background-color: #0a2e1a;
+    color: #ffffff;
+    border-top: 3px solid #3ddc84;
+    text-align: center;
+    padding: 1em 0;
+    font-size: 0.9em;
+    margin-top: 3em;
+
+}
+/*buttons*/
+.btn-forest {
+    background-color: #0a2e1a;
+    color: #ffffff;
+    border: none;
+
+}
+btn-forest:hover {
+    background-color: #3ddc84;
+    color: #0a2e1a;
+    border-color: #3ddc84;
+}
+lead-text {
+    font-size: 1.15em;
+
+}
+.note-text {
+    background-color: #b4f43c;
+    padding: 0.3em 0.6em;
+    color: #0a2e1a;
+}
+
+.placeholder-img {
+    background-color: #3ddc84;
+    color: #0a2e1a;
+    text-align: center;
+    padding: 2.5em 1em;
+    margin-bottom: 1em;
+}
+
+.placeholder-img-tall {
+
+    padding: 6em 1em;
+    margin-bottom: 0;
+}
+/*css grid for explore page*/
+.explore-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1.5em;
+    margin-top: 2em;
+}
+.explore-grid-section {
+    background-color: #f4f7f2;
+    padding: 1em;
+}
+.explore-grid .grid-wide{
+    grid-column: 1/4;
+}
+/*carousel*/
+.carousel-caption {
+    background-color: #0a2e1a;
+    color: #ffffff;
+
+}
+/*tablet*/
+@media screen and  (max-width: 949px) {
+    .explore-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+.explore-grid .grid-wide {
+    grid-column: 1/3;
+}
+}
 .page-link {
     color: #0B4D32;
 }
