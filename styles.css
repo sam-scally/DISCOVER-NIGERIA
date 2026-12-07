@@ -176,10 +176,21 @@ lead-text {
 }
 
 
+/*Culture page*/
+.art-banner {
+    background-image: url("../images/texture.jpg");
+    background-size: cover;
+    background-position: center;
+}
 
+.section-strip {
+    background-color: #0B4D32;
+}
 
-
-
+.table-green th {
+    background-color: #0B4D32;
+    color: white;
+}
 
 
 /*music page*/
