@@ -26,7 +26,7 @@
                         <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
                         <li class="nav-item"><a class="nav-link active" href="explore.html">Explore</a></li>
                         <li class="nav-item"><a class="nav-link" href="culture.html">Culture and Traditions</a></li>
-                            <li class="nav-item"><a class="nav-link" href="food.html">Cusines and food</a></li>
+                            <li class="nav-item"><a class="nav-link" href="food.html">Cuisine and food</a></li>
                             <li class="nav-item"><a class="nav-link" href="music.html">Music and Entertainment</a></li>
                             <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
 
@@ -99,7 +99,7 @@
             <li><a class="dropdown-item" href="#">Port Harcourt: oil capital</a></li>
         </ul>
     </div>
-    <p class="note-text">TO DO:show information about the selected city</p>
+    
 </section>
 <section id="demographics">
     <h2>Demographics</h2>
@@ -119,9 +119,9 @@
 
 <section id="datetime">
     <h2>Date and Time</h2>
-    <p>Nigeria is known for its rich cultural heritage, with over 250 ethnic groups, each with its own unique traditions, languages, and festivals. The country celebrates various cultural events, such as the Osun-Osogbo Festival and the Argungu Fishing Festival.</p>
+    <p>Nigeria uses the West Africa Time zone (WAT), which is <span data-bs-toggle="tooltip" data-bs-title="one hour ahead of Coordinated Universal Time">UTC+1</span>.</p>
 </section>  
-<section id="landmarks" CLASS="grid-wide">
+<section id="landmarks" class="grid-wide">
     <h2>Landmarks</h2>
     <p>Nigeria is home to several notable landmarks, including the Zuma Rock, Olumo Rock, and the Aso Rock. The country also has beautiful national parks, such as Yankari National Park and Cross River National Park, which are home to diverse wildlife.</p>
 <div id="landmarkcarousel" class="carousel slide" data-bs-ride="carousel">
@@ -131,13 +131,13 @@
           <div class="carousel-caption"><h3>Zuma Rock</h3><p>A huge rock formation in Abuja</p></div>
 
             </div>
-        </div>
+        
         <div class="carousel-item">
           <div class="placeholder-img tall">Olumo Rock, Abeokuta(placeholder)</div>
-            <div class="carousel-caption"><h3>Olumo rock </h3><p>A natural fotress in abeokuta</p></div>
+            <div class="carousel-caption"><h3>Olumo Rock</h3><p>A natural fortress in Abeokuta</p></div>
 
             </div>
-        </div>
+        
         <div class="carousel-item">
           <div class="placeholder-img tall">Aso Rock, Abuja(placeholder)</div>
             <div class="carousel-caption"><h3>Aso Rock</h3><p>A large rock formation located in the capital city of Abuja, Nigeria.</p></div>
@@ -159,32 +159,39 @@
 </div>
 
 </section>
+</div>
  <!-- Page Navigation -->
 
     
-    <br><br><br>    
-      <nav aria-label="Page navigation">
+       
+      <nav aria-label="Page navigation" class="mt-4">
         <ul class="pagination justify-content-center">
-            <li class="page-item disabled"><a class="page-link">Previous</a></li>
-            <li class="page-item "><a class="page-link" href="index.html">1</a></li>
+            <li class="page-item"><a class="page-link" href="index.html">Previous</a></li>
+            <li class="page-item"><a class="page-link" href="index.html">1</a></li>
             <li class="page-item active"><a class="page-link" href="explore.html">2</a></li>
             <li class="page-item"><a class="page-link" href="culture.html">3</a></li>
-            <li class="page-item"><a class="page-link" href="food.html">4</a></li>
+            <li class="page-item"><a class="page-link" href="food.html">4</a></li>  
             <li class="page-item"><a class="page-link" href="music.html">5</a></li>
             <li class="page-item"><a class="page-link" href="about.html">6</a></li>
-            <li class="page-item"><a class="page-link" href="explore.html">Next</a></li>
+            <li class="page-item"><a class="page-link" href="culture.html">Next</a></li>
         </ul>
         </nav>
-
-</div>
     </main>
+
+  
 <footer>
     <div class="container">
-        <p>Discover nigeria - developed by Adam Adegoke and Samuel Kayode</p>
+        <p>Discover Nigeria - developed by Adam Adegoke and Samuel Kayode</p>
     </div>
 </footer> 
 
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    const tooltips = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+    tooltips.forEach(function(item) {
+        new bootstrap.Tooltip(item);
+    });
+</script>
 </body>
 </html>
