@@ -38,45 +38,7 @@ header{
     color: #0a2e1a;
     background-color: #b4f43c;
 }
-/*phone blck theme*/
 
-@media screen and (max-width: 650px){
-    body{
-        background-color: #000000;
-        color: #ffffff;
-    }
-    h1, h2, h3, h4, h5, h6{
-        color: #ffffff;
-    }
-    header{
-        background-color: #0a2e1a;
-
-    }
-    .logo, .navbar-nav .nav-link{
-        color: #ffffff;
-    }
-    .navbar-toggler{
-        border-color: #3ddc84;
-    }
-    a{
-        color: #ffffff;
-    }
-    .explore-grid-section{
-        background-color: #0a2e1a;
-
-    }
-    .explore-grid{
-        grid-template-columns: 1fr, 1fr, 1fr;
-    }
-    .explore-grid .grid-wide{
-        grid-column: 1/2;
-    }
-    .btn-forest{
-        background-color: #3ddc84;
-        color: #0a2e1a;
-        border-color: #3ddc84;
-    }
-}
 
 /*footer*/
 footer {
@@ -144,6 +106,15 @@ footer {
     color: #ffffff;
 
 }
+.explore-grid img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.carousel-item img{
+    height: 400px;
+    object-fit: cover;
+}
 /*tablet*/
 @media screen and  (max-width: 949px) {
     .explore-grid {
@@ -156,12 +127,12 @@ footer {
 }
 }
 .page-link {
-    color: #0B4D32;
+    color: #0a2e1a;
 }
 
 .page-item.active .page-link {
-    background-color: #008751;
-    border-color: #008751;
+    background-color: #0a2e1a;
+    border-color: #0a2e1a;
     color: #FFFFFF;
 }
 
@@ -181,17 +152,17 @@ footer {
 
 /*Culture page*/
 .art-banner {
-    background-image: url("../images/10320.jpg");
+    background-image: url("images/10320.jpg");
     background-size: cover;
     background-position: center;
 }
 
 .section-strip {
-    background-color: #0B4D32;
+    background-color: #0a2e1a;
 }
 
 .table-green th {
-    background-color: #0B4D32;
+    background-color: #0a2e1a;
     color: white;
 }
 
@@ -215,7 +186,7 @@ footer {
   margin-bottom: 1em;
   text-align: center;
 }
-.about-cards, .about-teams{
+.about-cards, .about-team{
 
     display: flex;
     flex-wrap: wrap ;
@@ -285,5 +256,100 @@ footer {
     margin-bottom: 0.5em;
 }
 
+/*phone blck theme*/
+
+@media screen and (max-width: 650px){
+    body{
+        background-color: #000000;
+        color: #ffffff;
+    }
+    h1{
+        font-size: 2em;
+    }
+    h1, h2, h3, h4, h5, h6{
+        color: #ffffff;
+    }
+    header{
+        background-color: #0a2e1a;
+
+    }
+    .logo, .navbar-nav .nav-link{
+        color: #ffffff;
+    }
+    .navbar-toggler{
+        border-color: #3ddc84;
+    }
+    .navbar-toggler-icon{
+        filter: invert(1);
+    }   
+    a{
+        color: #ffffff;
+    }
+    .explore-grid section{
+        background-color: #0a2e1a;
+
+    }
+    .explore-grid{
+        grid-template-columns: 1fr;
+    }
+    .explore-grid .grid-wide{
+        grid-column: 1/2;
+    }
+    .explore-grid .carousel-item img{
+       height: 250px;
+    }
+   .carousel-caption h3{
+        font-size: 1em;
+    }
+    .carousel-caption p{
+      display: none;
+    }
+    .card{
+        background-color: #0a2e1a;
+        color: #ffffff;
+        border-color: #3ddc84;
+    }
+    .page-link{
+        color: #ffffff;
+        background-color: #0a2e1a;
+        border-color: #3ddc84;
+    }
+    .page-item.active .page-link{
+        background-color: #3ddc84;
+        color: #0a2e1a;
+        
+    }
+    .page-item.disabled .page-link{
+        background-color: #000000;
+        color: #888888;
+    }
+    .dropdown-menu{
+        background-color: #0a2e1a;
+        
+    }
+    .dropdown-item{
+        color: #ffffff;
+    }
+    .dropdown-item:hover{
+        background-color: #3ddc84;
+        color: #0a2e1a;
+    }
+    .bg-light{
+        background-color: #0a2e1a !important;
+    }
+    .table{
+        --bs-table-color: #ffffff;
+        --bs-table-stripped-color: #ffffff;
+        --bs-table-striped-bg: rgba(255, 255, 255, 0.1);
+    }
+    .table caption{
+        color: #ffffff;
+    }
+    .btn-forest{
+        background-color: #3ddc84;
+        color: #0a2e1a;
+        border-color: #3ddc84;
+    }
+}
 /*music page*/
 /*experiment with music video compilation for afrobeats*/
